@@ -1,0 +1,15 @@
+[project]
+name = "saga"
+version = "0.1.0"
+description = "Saga Pattern — E-Commerce Checkout"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn>=0.34",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+    "httpx>=0.28",
+]
